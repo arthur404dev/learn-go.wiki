@@ -1,8 +1,13 @@
 _Imagine you have a robot friend who speaks a special language called Go. To make the robot say "Hello World!" we need to write down some magic words in its own language. We're teaching the robot to say hello to everyone in the world. We'll cover all those magical words using the robot's language, and your own robot will say "Hello World!" on your screen!_
 
+<p align="center"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-robot.png" width="350"></p>
+
+
 **Golang**, also known as [**Go**](https://go.dev/), is a programming language created by [Google](https://www.google.com/). It's like a tool for telling computers what to do. Programmers like Go because it's simple, fast, and has a neat way of doing things, which makes their job easier.
 
 ## A Brief History
+
+<p align="left"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-detective.png" width="250"></p>
 
 - Developed by [Robert Griesemer](https://en.wikipedia.org/wiki/Robert_Griesemer), [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) and [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) at Google, and first released 2009.
 - Created to improve programming productivity in an era of multicore, networked machines and large codebases.
@@ -27,3 +32,13 @@ A compiled language, like Go, is one where the source code is transformed (compi
 
 1. **Parsing:** The Go compiler reads the source code and checks it for syntax errors. It understands the structure and components (like variables and functions)
 2. **Type Checking:** Go is a statically-typed language, meaning types (like integers, strings) are checked at compile time. The compiler verifies that all operations are type-safe
+3. **Intermediate Representation (IR):** The compiler converts the code into an intermediate, lower-level representation. This IR is more abstract than machine code but less abstract than the high-level Go code
+4. **Optimization:** The compiler optimizes this IR for performance, eliminating unnecessary operations and enhancing the code's efficiency
+5. **Code Generation:** The compiler translates the IR into machine code specific to the target platform (like Windows, macOS, Linux)
+6. **Linking:** Any external packages or libraries used in the code are linked to create a final executable
+
+## Let's get to the "Hello World" in Go
+
+Now let's work on the steps to finally get your computer to say "Hello World!" using Go:
+
+1. **Install Go:** First we need to make sure of having Go installed on your computer
