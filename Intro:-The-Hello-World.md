@@ -1,13 +1,13 @@
-_Imagine you have a robot friend who speaks a special language called Go. To make the robot say "Hello World!" we need to write down some magic words in its own language. We're teaching the robot to say hello to everyone in the world. We'll cover all those magical words using the robot's language, and your own robot will say "Hello World!" on your screen!_
+> _Imagine you have a robot friend who speaks a special language called Go. To make the robot say "Hello World!" we need to write down some magic words in its own language. We're teaching the robot to say hello to everyone in the world. We'll cover all those magical words using the robot's language, and your own robot will say "Hello World!" on your screen!_
 
-<kbd align="center"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-robot.png" width="350"/></kbd>
+<p align="center"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-robot.png" width="350"/></p>
 
 
 **Golang**, also known as [**Go**](https://go.dev/), is a programming language created by [Google](https://www.google.com/). It's like a tool for telling computers what to do. Programmers like Go because it's simple, fast, and has a neat way of doing things, which makes their job easier.
 
 ## A Brief History
 
-<kbd align="left"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-detective.png" width="250"></kbd>
+<p align="left"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-detective.png" width="250"></p>
 
 - Developed by [Robert Griesemer](https://en.wikipedia.org/wiki/Robert_Griesemer), [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) and [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) at Google, and first released 2009.
 - Created to improve programming productivity in an era of multicore, networked machines and large codebases.
@@ -41,4 +41,19 @@ A compiled language, like Go, is one where the source code is transformed (compi
 
 Now let's work on the steps to finally get your computer to say "Hello World!" using Go:
 
-1. **Install Go:** First we need to make sure of having Go installed on your computer
+1. **Install Go:** First we need to make sure of having Go installed on your computer. Follow our [installation notes](https://github.com/arthur404dev/learn-go/blob/main/installation/readme.md) for your specific operational system.
+2. **Write the Code:** Create a file named `main.go` and write the following:
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+   fmt.Println("Hello, World!")
+}
+```
+3. **Initialize Go Module:** In your terminal, type `go mod init example/hello`. This sets up a new module.
+4. **Run the Program:** Type `go run main.go` in your terminal, and you'll see "Hello, World!" on the screen.
+
+Congratulations, now you created your first Go program, and taught your robot friend to greet the world. Don't worry if you don't fully grasp what the magic keywords are, we'll be covering that later. For now be happy that you helped your friend talk!
