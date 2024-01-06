@@ -1,13 +1,13 @@
 _Imagine you have a robot friend who speaks a special language called Go. To make the robot say "Hello World!" we need to write down some magic words in its own language. We're teaching the robot to say hello to everyone in the world. We'll cover all those magical words using the robot's language, and your own robot will say "Hello World!" on your screen!_
 
-<p align="center"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-robot.png" width="350"></p>
+<kbd align="center"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-robot.png" width="350"/></kbd>
 
 
 **Golang**, also known as [**Go**](https://go.dev/), is a programming language created by [Google](https://www.google.com/). It's like a tool for telling computers what to do. Programmers like Go because it's simple, fast, and has a neat way of doing things, which makes their job easier.
 
 ## A Brief History
 
-<p align="left"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-detective.png" width="250"></p>
+<kbd align="left"><img src="https://github.com/arthur404dev/learn-go/blob/main/assets/images/gopher-detective.png" width="250"></kbd>
 
 - Developed by [Robert Griesemer](https://en.wikipedia.org/wiki/Robert_Griesemer), [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) and [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) at Google, and first released 2009.
 - Created to improve programming productivity in an era of multicore, networked machines and large codebases.
