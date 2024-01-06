@@ -1,0 +1,29 @@
+_Imagine you have a robot friend who speaks a special language called Go. To make the robot say "Hello World!" we need to write down some magic words in its own language. We're teaching the robot to say hello to everyone in the world. We'll cover all those magical words using the robot's language, and your own robot will say "Hello World!" on your screen!_
+
+**Golang**, also known as [**Go**](https://go.dev/), is a programming language created by [Google](https://www.google.com/). It's like a tool for telling computers what to do. Programmers like Go because it's simple, fast, and has a neat way of doing things, which makes their job easier.
+
+## A Brief History
+
+- Developed by [Robert Griesemer](https://en.wikipedia.org/wiki/Robert_Griesemer), [Rob Pike](https://en.wikipedia.org/wiki/Rob_Pike) and [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) at Google, and first released 2009.
+- Created to improve programming productivity in an era of multicore, networked machines and large codebases.
+
+## Pros
+
+- **Speed:** Go is really fast, like a supercar in a race
+- **Simplicity:** The language has a lot of necessary building blocks out of the box, you just build with them
+- **Concurrency:** Think of it as being like an octopus, really good at doing many things at once
+- **Strong Community:** A lot of people are really excited and love using Go, so there's a lot of support from the community, building cool tools and content
+
+## Cons
+
+- **Limited Libraries:** Compared to other languages Go don't have as many external libraries built by other people, specially being a younger language
+- **Not Object-Oriented:** This is a way a lot of developers organize their code, and Go does differently from that, for those people that's a con
+
+## Golang is a Compiled Language
+
+A compiled language, like Go, is one where the source code is transformed (compiled) into a standalone executable file by a compiler before it's run on any machine. This executable is in machine code, which the computer's processor understands directly.
+
+### Compilation Process in Go:
+
+1. **Parsing:** The Go compiler reads the source code and checks it for syntax errors. It understands the structure and components (like variables and functions)
+2. **Type Checking:** Go is a statically-typed language, meaning types (like integers, strings) are checked at compile time. The compiler verifies that all operations are type-safe
